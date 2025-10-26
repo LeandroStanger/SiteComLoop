@@ -53,9 +53,6 @@ SiteComLoop/
 ├── index.html          # Página principal
 ├── style.css           # Estilos e animações
 ├── script.js           # Lógica JavaScript para loops
-├── assets/             # Diretório de recursos (imagens, ícones, etc.)
-│   ├── images/         # Imagens do projeto
-│   └── icons/          # Ícones e SVG
 └── README.md           # Documentação do projeto
 ```
 
